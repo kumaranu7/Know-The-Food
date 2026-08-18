@@ -1,0 +1,12 @@
+{
+  "name": "know-the-food",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "displayName": "Know The Food",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "test": "npm run build && npm run validate && node tests/catalogue.test.mjs"
+  }
+}
